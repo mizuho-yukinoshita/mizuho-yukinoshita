@@ -35,6 +35,7 @@ I've spent 4.5 years on the server side of a mobile game that has been running f
 ### Public work
 
 - [**Patching a PHP security release in 40 minutes on an LB → ASG → EC2 stack**](https://dev.to/mizuho-yukinoshita/patching-a-php-security-release-in-40-minutes-on-an-lb-asg-ec2-stack-f11) — Backported upstream fixes onto Ubuntu's package and rolled them out to production the same night ([Japanese](https://qiita.com/mizuho-yukinoshita/items/70158680be6672dd357a)).
+- [**php8.5-fpm on Ubuntu 26.04: the 1.6 update does not fix a root privilege escalation**](https://dev.to/mizuho-yukinoshita/php85-fpm-on-ubuntu-2604-the-16-update-does-not-fix-a-root-privilege-escalation-3986) — Found that a CVE fix listed in Ubuntu's changelog was missing from the package and reported it ([Launchpad #2175125](https://bugs.launchpad.net/ubuntu/+source/php8.5/+bug/2175125), now fixed) ([Japanese](https://qiita.com/mizuho-yukinoshita/items/22be025ee1f700cbbc3d)).
 - [**infra**](https://github.com/mizuho-yukinoshita/infra) — Terraform templates with keyless auth (AWS / GCP OIDC and Workload Identity), a plan → approve → apply Jenkins pipeline, and CI with tflint and trivy.
 - **OSS** — [Abedalkareem/games_services#177](https://github.com/Abedalkareem/games_services/pull/177): added an optional `forceRefreshToken` to Android `requestServerSideAccess` (merged).
 
@@ -49,7 +50,7 @@ I've spent 4.5 years on the server side of a mobile game that has been running f
 
 東京のバックエンド／基盤エンジニア · AWS Certified DevOps Engineer – Professional
 
-運営10年目のモバイルゲームで、サーバーサイドを4年半担当しています。シャーディングされたAurora MySQL上のゲームAPI開発と性能改善、手作業だったデプロイやインフラのコード化に取り組んできました。5名のサーバーチームのリーダーを務めながら、自分も毎日コードを書いています。現在はAWS LambdaとAmazon IVSを使ったライブ配信プラットフォームの開発も並行して担当しています。
+10年以上続くモバイルゲームで、サーバーサイドを4年半担当しています。シャーディングされたAurora MySQL上のゲームAPI開発と性能改善、手作業だったデプロイやインフラのコード化に取り組んできました。5名のサーバーチームのリーダーを務めながら、自分も毎日コードを書いています。現在はAWS LambdaとAmazon IVSを使ったライブ配信プラットフォームの開発も並行して担当しています。
 
 ### 取り組んできたこと
 
@@ -62,6 +63,7 @@ I've spent 4.5 years on the server side of a mobile game that has been running f
 ### 公開しているもの
 
 - [**LB → ASG → EC2 構成でも PHP の脆弱性対応を 40 分で終わらせる**](https://qiita.com/mizuho-yukinoshita/items/70158680be6672dd357a)：upstreamの修正をUbuntuのパッケージに移植し、公開当日の夜のうちに本番へ適用した記録（[英語版](https://dev.to/mizuho-yukinoshita/patching-a-php-security-release-in-40-minutes-on-an-lb-asg-ec2-stack-f11)）
+- [**Ubuntu 26.04 の php8.5-fpm、1.6 では root 昇格の脆弱性が直っていない**](https://qiita.com/mizuho-yukinoshita/items/22be025ee1f700cbbc3d)：Ubuntuのセキュリティ更新で、changelogに載っているCVEの修正がパッケージに入っていないことを見つけて報告した件（[Launchpad #2175125](https://bugs.launchpad.net/ubuntu/+source/php8.5/+bug/2175125)、修正済み）（[英語版](https://dev.to/mizuho-yukinoshita/php85-fpm-on-ubuntu-2604-the-16-update-does-not-fix-a-root-privilege-escalation-3986)）
 - [**infra**](https://github.com/mizuho-yukinoshita/infra)：Terraformテンプレート集。AWS / GCPのOIDC・Workload Identityによる鍵なし認証、plan→承認→applyのJenkinsパイプライン、tflint・trivyによるCI
 - **OSS**：[Abedalkareem/games_services#177](https://github.com/Abedalkareem/games_services/pull/177)。Androidの `requestServerSideAccess` に `forceRefreshToken` のオプションを追加（マージ済み）
 
